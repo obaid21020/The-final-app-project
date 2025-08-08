@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "406736427181",
+    "project_id": "talenttap-3ef39",
+    "storage_bucket": "talenttap-3ef39.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:406736427181:android:64ba231220464d82ec8e24",
+        "android_client_info": {
+          "package_name": "com.talenttapv1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "406736427181-13k039u4gfvo7vbft3v8nh8aprk7gvhm.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.talenttapv1",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "406736427181-635cuo2qsr12n1utvnv1s4itt0249g2s.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYG7zrsVzcjIJ9FpMcGEKaLGyLkpNYvXY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "406736427181-635cuo2qsr12n1utvnv1s4itt0249g2s.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
